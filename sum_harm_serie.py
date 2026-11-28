@@ -15,7 +15,7 @@ def main():
         counter = 1
 
         # get the user number
-        user_number_str = input("Enter a number :")
+        user_number_str = input("Enter a positive integer :")
 
         # set up a try catch
         try:
@@ -36,7 +36,7 @@ def main():
                     break
                 else:
                     print(
-                        f"{user_number_int} is not a positive number , Please try again."
+                        f"{user_number_int} is not a positive integer , Please try again."
                     )
             else:
                 print(
