@@ -45,7 +45,9 @@ def main():
         except ValueError:
             print(f"{user_number_str} is not an integer , Please try again.")
     # Display the sum to user
-    print("The sum of the harmonic series of {} is : {:,.2f}".format(user_number_int, sum))
+    print(
+        "The sum of the harmonic series of {} is : {:,.2f}".format(user_number_int, sum)
+    )
 
     # Display the finally statement
     print("Thanks for playing!!")
